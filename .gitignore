@@ -1,0 +1,6 @@
+node_modules
+.env
+.vercel
+.firebase-admin-.json
+.converKey.jsfirebase-admin.json
+firebase-admin.json
